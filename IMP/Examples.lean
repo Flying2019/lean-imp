@@ -12,13 +12,13 @@ def testArrayLength : AExp := len("arr")
 
 def testArrayIndex : AExp := "arr"[(5 : Nat)]
 
-notation "test" => If True Then skip Else skip
+notation "test" => If BTrue Then skip Else skip
 
 def testCom : Com :=
-  "x" :=b False;
+  "x" :=b BFalse;
   "y" :=n (10 : Nat);
   "z" :=n "x" + "y" * (2 : Nat);
-  If ("z" >= (20 : Nat)) Then ("x" :=b True) Else ("x" :=b False);
+  If ("z" >= (20 : Nat)) Then ("x" :=b BTrue) Else ("x" :=b BFalse);
   While !"x" Do
     "y" :=n ("y" - (1 : Nat)) + (2 : Nat);
     skip

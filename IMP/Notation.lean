@@ -16,8 +16,8 @@ scoped infix:60 " == " => BExp.eq
 scoped infixl:55 " && " => BExp.and
 scoped infixl:55 " || " => BExp.or
 scoped prefix:60 "!" => BExp.not
-scoped notation "True" => BExp.tt
-scoped notation "False" => BExp.ff
+scoped notation "BTrue" => BExp.tt
+scoped notation "BFalse" => BExp.ff
 
 scoped notation "len(" x ")" => AExp.length x
 scoped notation x "[" i "]" => AExp.index x i
