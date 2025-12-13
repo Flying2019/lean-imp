@@ -50,4 +50,7 @@ instance : Coe String ArrayExp where
 instance : Coe Nat AExp where
   coe n := AExp.nat n
 
+instance instOfNatAExp (n : Nat) : OfNat AExp n where
+  ofNat := AExp.nat n
+
 end IMP
